@@ -1,2 +1,2 @@
 
-- Reduce TPS usage of AutumnTaiga biome
+- Reduce TPS usage of AutumnTaiga biome during worldgen
