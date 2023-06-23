@@ -1,3 +1,3 @@
-Worldgen
+# Worldgen
  
-Stone Mountains + MapleForest generation improved
+- Stone Mountains + MapleForest generation improved
