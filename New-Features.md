@@ -1,3 +1,3 @@
 # Worldgen
 
-* Add modded Flowers during worldgen
+* Add modded Flowers/mushrooms during worldgen
