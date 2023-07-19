@@ -4,10 +4,6 @@ Fix alot of cascading worldgen
 
 Fix some recursives calls that make high tps usage
 
-Patch all getRandomTreeFeature methods (fix trees are not generated correctly)
-
-Patch all addDoublePlants methods
-
 Fix [#1](https://github.com/quentin452/Novam-Terram-Continuation/issues/1)
 
 Add some minor patches
@@ -17,6 +13,8 @@ Reduce TPS lags during worldgen
 Micro optimization for sapplings
 
 Make sure that in all decorate methods , super.decorate calls are at the end of methods
+
+Optimize all getRandomTreeFeature + addDoublePlants methods
 
 # Experimental
 
