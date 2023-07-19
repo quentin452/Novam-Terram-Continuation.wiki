@@ -1,3 +1,3 @@
 # Worldgen
  
-- Stone Mountains + MapleForest generation improved
+- Stone Mountains + MapleForest + BiomeAegenArchipelago generation improved
