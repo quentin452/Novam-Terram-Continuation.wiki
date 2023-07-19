@@ -1,5 +1,5 @@
 # Worldgen
  
-- Stone Mountains + MapleForest + BiomeAegenArchipelago generation improved
+- Improve some biomes generation
 
 - Add modded Flowers during worldgen
