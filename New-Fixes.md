@@ -8,7 +8,7 @@ Fix all getRandomTreeFeature methods (fix trees are not generated correctly)
 
 Fix all addDoublePlants methods
 
-Fix https://github.com/quentin452/Novam-Terram-Continuation/issues/1
+Fix [#1](https://github.com/quentin452/Novam-Terram-Continuation/issues/1)
 
 Add some minor patches
 
