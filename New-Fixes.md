@@ -4,9 +4,9 @@ Fix alot of cascading worldgen
 
 Fix some recursives calls that make high tps usage
 
-Fix all getRandomTreeFeature methods (fix trees are not generated correctly)
+Patch all getRandomTreeFeature methods (fix trees are not generated correctly)
 
-Fix all addDoublePlants methods
+Patch all addDoublePlants methods
 
 Fix [#1](https://github.com/quentin452/Novam-Terram-Continuation/issues/1)
 
