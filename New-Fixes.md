@@ -16,6 +16,14 @@ Reduce TPS usage of AutumnTaiga biome during worldgen
 
 Micro optimization for sapplings
 
+Make sure that in all decorate methods , super.decorate calls are at the end of methods
+
+Optimize BiomeLushDesert gen perf
+
+# Experimental
+
+add leaf culling to Novam Terram leaves
+
 # Fixe from the official github repo
 
 Fix #18 
