@@ -12,13 +12,11 @@ Fix [#1](https://github.com/quentin452/Novam-Terram-Continuation/issues/1)
 
 Add some minor patches
 
-Reduce TPS usage of AutumnTaiga biome during worldgen
+Reduce TPS lags during worldgen
 
 Micro optimization for sapplings
 
 Make sure that in all decorate methods , super.decorate calls are at the end of methods
-
-Optimize BiomeLushDesert gen perf
 
 # Experimental
 
