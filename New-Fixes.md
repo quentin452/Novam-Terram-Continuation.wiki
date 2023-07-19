@@ -26,6 +26,6 @@ add leaf culling to Novam Terram leaves
 
 # Fixe from the official github repo
 
-Fix #18 
+Fix [#18](https://github.com/TheKiipster/Novam-Terram/issues/18) 
 
-Seem to fix #13 + #12
+Seem to fix [#13](https://github.com/TheKiipster/Novam-Terram/issues/13) + [#12](https://github.com/TheKiipster/Novam-Terram/issues/12)
