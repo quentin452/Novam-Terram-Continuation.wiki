@@ -4,8 +4,13 @@ Fix alot of cascading worldgen
 
 Fix some recursives calls that make high tps usage
 
-Add some minor patches
+Fix all getRandomTreeFeature methods (fix trees are not generated correctly)
 
+Fix all addDoublePlants methods
+
+Fix https://github.com/quentin452/Novam-Terram-Continuation/issues/1
+
+Add some minor patches
 
 Reduce TPS usage of AutumnTaiga biome during worldgen
 
