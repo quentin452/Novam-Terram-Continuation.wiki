@@ -5,6 +5,8 @@ Fix alot of cascading worldgen
 Fix some recursives calls that make high tps usage
 
 Fix [#1](https://github.com/quentin452/Novam-Terram-Continuation/issues/1)
+Fix [#3](https://github.com/quentin452/Novam-Terram-Continuation/issues/3)
+Fix [#13](https://github.com/quentin452/Novam-Terram-Continuation/issues/13)
 
 Add some minor patches
 
